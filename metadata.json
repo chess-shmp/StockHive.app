@@ -1,0 +1,6 @@
+{
+  "name": "StockHive",
+  "description": "A professional stock analysis and portfolio tracking application.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
